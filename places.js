@@ -1,0 +1,41 @@
+/* Geographic point markers: representative city/municipal town centers, not surveyed street addresses.
+   Source coordinates: https://en.wikipedia.org/wiki/Batangas#Administrative_divisions
+   Name/count cross-check: https://psa.gov.ph/classification/psgc/citimuni/0401000000
+   34 PSGC cities/municipalities in Batangas as of 2025/2026. */
+window.FM_PLACES = [
+  {name:'Agoncillo',lat:13.9348,lon:120.9285,type:'municipality'},
+  {name:'Alitagtag',lat:13.8653,lon:121.0046,type:'municipality'},
+  {name:'Balayan',lat:13.9503,lon:120.7334,type:'municipality'},
+  {name:'Balete',lat:14.0168,lon:121.0998,type:'municipality'},
+  {name:'Batangas City',lat:13.7561,lon:121.0577,type:'city'},
+  {name:'Bauan',lat:13.7925,lon:121.0076,type:'municipality'},
+  {name:'Calaca City',lat:13.9304,lon:120.8128,type:'city'},
+  {name:'Calatagan',lat:13.8329,lon:120.6322,type:'municipality'},
+  {name:'Cuenca',lat:13.9015,lon:121.0492,type:'municipality'},
+  {name:'Ibaan',lat:13.8196,lon:121.1358,type:'municipality'},
+  {name:'Laurel',lat:14.0504,lon:120.9332,type:'municipality'},
+  {name:'Lemery',lat:13.8837,lon:120.9132,type:'municipality'},
+  {name:'Lian',lat:14.0357,lon:120.6534,type:'municipality'},
+  {name:'Lipa City',lat:13.9414,lon:121.1642,type:'city'},
+  {name:'Lobo',lat:13.6473,lon:121.2100,type:'municipality'},
+  {name:'Mabini',lat:13.7476,lon:120.9412,type:'municipality'},
+  {name:'Malvar',lat:14.0542,lon:121.1548,type:'municipality'},
+  {name:'Mataas na Kahoy',lat:13.9625,lon:121.1137,type:'municipality'},
+  {name:'Nasugbu',lat:14.0734,lon:120.6322,type:'municipality'},
+  {name:'Padre Garcia',lat:13.8777,lon:121.2116,type:'municipality'},
+  {name:'Rosario',lat:13.8442,lon:121.2035,type:'municipality'},
+  {name:'San Jose',lat:13.8802,lon:121.1019,type:'municipality'},
+  {name:'San Juan',lat:13.8246,lon:121.3962,type:'municipality'},
+  {name:'San Luis',lat:13.8585,lon:120.9163,type:'municipality'},
+  {name:'San Nicolas',lat:13.9302,lon:120.9521,type:'municipality'},
+  {name:'San Pascual',lat:13.7844,lon:121.0302,type:'municipality'},
+  {name:'Santa Teresita',lat:13.8698,lon:120.9769,type:'municipality'},
+  {name:'Santo Tomas City',lat:14.1068,lon:121.1616,type:'city'},
+  {name:'Taal',lat:13.8803,lon:120.9238,type:'municipality'},
+  {name:'Talisay',lat:14.0944,lon:121.0219,type:'municipality'},
+  {name:'Tanauan City',lat:14.0853,lon:121.1528,type:'city'},
+  {name:'Taysan',lat:13.7968,lon:121.1885,type:'municipality'},
+  {name:'Tingloy',lat:13.6592,lon:120.8734,type:'municipality',island:true},
+  {name:'Tuy',lat:14.0219,lon:120.7299,type:'municipality'},
+  {name:'Levitown (Balete transfer)',lat:13.97053,lon:121.16571,type:'terminal'}
+];

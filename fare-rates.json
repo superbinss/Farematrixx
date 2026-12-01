@@ -1,0 +1,23 @@
+{
+  "jeepney": {
+    "base": 14,
+    "covered": 4,
+    "perKm": 2,
+    "date": "2026-09-28",
+    "source": "https://www.philstar.com/headlines/2026/09/27/2559277/jeepney-fares-p14-starting-sept-28-buses-taxis-tnvs-also-hike-rates"
+  },
+  "modern": {
+    "base": 17,
+    "covered": 4,
+    "perKm": 2.4,
+    "date": "2026-09-28",
+    "source": "https://www.philstar.com/headlines/2026/09/27/2559277/jeepney-fares-p14-starting-sept-28-buses-taxis-tnvs-also-hike-rates"
+  },
+  "bus": {
+    "base": 12,
+    "covered": 5,
+    "perKm": 2.2,
+    "date": "2026-09-28",
+    "source": "https://www.philstar.com/headlines/2026/09/27/2559277/jeepney-fares-p14-starting-sept-28-buses-taxis-tnvs-also-hike-rates"
+  }
+}

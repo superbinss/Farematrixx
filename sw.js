@@ -1,0 +1,6 @@
+/* Change CACHE when publishing updated files. Paths are relative to the repository root. */
+const CACHE='farematrix-v7-release-2';
+const CORE=['./','./index.html','./styles.css','./app.js','./pwa.js','./places.js','./transit.js','./roads.demo.js','./roads.generated.js','./manifest.json','./assets/favicon.svg','./assets/icon-192.png','./assets/icon-512.png','./README.md','./SOURCES.md'];
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('farematrix-v7-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
+self.addEventListener('fetch',event=>{if(event.request.method!=='GET')return;const url=new URL(event.request.url);if(url.origin!==self.location.origin||!url.href.startsWith(self.registration.scope))return;const allowed=CORE.some(p=>new URL(p,self.registration.scope).pathname===url.pathname);if(!allowed&&event.request.mode!=='navigate')return;event.respondWith((async()=>{const cache=await caches.open(CACHE);if(event.request.mode==='navigate'){return (await cache.match('./index.html'))||fetch(event.request);}const cached=await cache.match(url.pathname);if(cached)return cached;return fetch(event.request);})());});
